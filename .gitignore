@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.smartseek_index/
+.pytest_cache/
+*.egg-info/

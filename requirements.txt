@@ -1,0 +1,4 @@
+# Embeddings + FAISS semantic search (CPU). Versions chosen for broad Python support (incl. 3.13 wheels on Windows).
+sentence-transformers==3.3.1
+faiss-cpu==1.9.0.post1
+numpy>=2.1.0,<3
